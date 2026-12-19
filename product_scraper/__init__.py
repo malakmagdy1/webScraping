@@ -1,0 +1,1 @@
+"""Public electronics catalogue scraper."""
